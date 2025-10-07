@@ -16,6 +16,7 @@
     box-sizing: border-box;
 
     font-family: var(--textFont);
+    scroll-behavior: smooth;
 }
 
 h1,
@@ -199,8 +200,11 @@ main {
 
 
 /* ourCars */
-.ourCars{
-
+.ourCars {
+    padding: 1em 0;
+}
+.ourCars h2{
+    padding: 1em 0;
 }
 .ourCars img{
     width: 100%;
@@ -212,23 +216,38 @@ main {
     overflow-x: scroll;
     display: flex;
     gap: 1em;
-    background-color: lightgreen;
     padding: 0 1em;
+
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
 }
 .carousel >*{
     flex: 1 0 45%;
+    scroll-snap-align: end;
 }
 .carouselBtn{
     position: absolute;
     top: 40%;
-    background-color: var(--highlight);
+    color: var(--primary-color);
+    background-color: var(--background);
     padding: .5em;
     font-size: 1.25em;
     border: none;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.3);
     border-radius: 50%;
+    cursor: pointer;
+    transition: .25s;
+}
+.carouselBtn:hover{
+    color: var(--background);
+    background-color: var(--highlight);
+}
+#leftButton{
+    transform: translateX(.125em);
 }
 #rightButton{
     right: 0;
+    transform: translateX(-.125em);
 }
 .car{
     display: flex;
@@ -241,8 +260,26 @@ main {
     text-align: center;
     font-size: 1.5em;
     padding: .5em 0;
+    font-weight: 300;
 }
-
+.carouselDotsContainer{
+    display: flex;
+    gap: .5em;
+    justify-content: center;
+}
+.dot{
+    width: 2em;
+    height: 2em;
+    border-radius: 50%;
+    box-shadow: 0px 0px 3px var(--primary-color);
+    background-color: var(--background);
+    display: block;
+    cursor: pointer;
+    transition: .25s;
+}
+.dot.active{
+    background-color: var(--highlight);
+}
 
 /* Tablets */
 @media (min-width: 768px) {}
