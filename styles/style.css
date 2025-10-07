@@ -1,0 +1,255 @@
+:root {
+    --primary-color: #0047AB;
+    --secondary-color: #333333;
+    --highlight: #FF5722;
+    --background: #FFFFFF;
+
+    --titleFont: 'Poppins', sans-serif;
+    --textFont: 'Roboto', sans-serif;
+    --chooseText-gap: .2em;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: var(--textFont);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--titleFont);
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.5em;
+}
+
+ul {
+    list-style: none;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5em;
+}
+
+.container {
+    padding: 5%;
+}
+
+/* Header/Nav */
+
+.header {
+    padding-bottom: 1em;
+    color: black;
+    min-height: 6em;
+}
+
+.header span {
+    font-weight: 800;
+    font-size: 1.25em;
+}
+
+
+.header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.showNavButtons,
+.header select {
+    padding: .5em;
+    border: none;
+    border-radius: .75em;
+    color: black;
+    font-size: 1em;
+    background-color: var(--background);
+    border: 1px solid black;
+}
+
+.navButtons {
+    display: none;
+    flex-direction: column;
+    align-items: end;
+    gap: 1.25em;
+}
+
+.navButtons a {
+    color: var(--background);
+    background-color: var(--highlight);
+    padding: .5em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: .25em;
+    font-weight: 500;
+}
+
+
+
+
+
+
+
+/* Hero */
+
+.hero {
+    min-height: 80vh;
+    max-width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    gap: 1em;
+
+    text-align: center;
+    background-image: url(../images/pexels-element5-1051071.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: var(--background);
+    font-size: 1.25em;
+    border-radius: 1em;
+}
+
+.hero h1 {
+    filter: drop-shadow(1px 1px 4px rgba(0, 0, 0, 0.7));
+    font-size: 1.75em;
+    max-width: 70%;
+    text-align: left;
+    margin-top: 30%;
+    margin-left: 12.5%;
+    font-weight: 300;
+    letter-spacing: 1px;
+
+}
+
+.hero h1 span {
+    font-size: 1.5em;
+}
+
+.seeMore {
+    color: var(--background);
+    background-color: var(--highlight);
+    padding: .75em 1em;
+    border-radius: 2em;
+}
+
+/* choose */
+
+.whyChoose {
+    background-color: rgba(0, 0, 0, 0.05);
+    padding: 5em 0;
+}
+
+.whyChoose h2 {
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 1.5em;
+}
+
+.whyChoose h2 span {
+    color: rgba(0, 0, 0, 0.4);
+}
+
+.whyChoose ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--chooseText-gap)
+}
+
+.whyChoose li:first-child {
+    border-top-left-radius: 1em;
+    border-top-right-radius: 1em;
+}
+
+.whyChoose li:last-child {
+    border-bottom-left-radius: 1em;
+    border-bottom-right-radius: 1em;
+}
+
+.whyChoose li {
+    background-color: var(--background);
+    padding: 1em;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.whyChoose i {
+    padding: .5em .25em;
+    font-size: 1.5em;
+    color: var(--primary-color);
+}
+.chooseText h3{
+    font-weight: 600;
+    padding: .5em 0;
+    text-align: left;
+}
+.chooseText p {
+    color: rgba(0, 0, 0, 0.6);
+}
+
+
+
+
+/* ourCars */
+.ourCars{
+
+}
+.ourCars img{
+    width: 100%;
+}
+.carouselWrapper{
+    position: relative;
+}
+.carousel{
+    overflow-x: scroll;
+    display: flex;
+    gap: 1em;
+    background-color: lightgreen;
+    padding: 0 1em;
+}
+.carousel >*{
+    flex: 1 0 45%;
+}
+.carouselBtn{
+    position: absolute;
+    top: 40%;
+    background-color: var(--highlight);
+    padding: .5em;
+    font-size: 1.25em;
+    border: none;
+    border-radius: 50%;
+}
+#rightButton{
+    right: 0;
+}
+.car{
+    display: flex;
+    flex-direction: column;
+}
+.car img{
+    flex: 1;
+}
+.car p{
+    text-align: center;
+    font-size: 1.5em;
+    padding: .5em 0;
+}
+
+
+/* Tablets */
+@media (min-width: 768px) {}
+
+
+/* Small laptops / desktops */
+@media (min-width: 1024px) {}
+
+/* Large desktops */
+@media (min-width: 1280px) {}
