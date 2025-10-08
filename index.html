@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,26 +8,26 @@
     <link rel="stylesheet" href="/styles/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="shortcut icon" href='./assets/bonVoyageIcon.png' type="image/x-icon">
     <link
         href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
     <script src="https://kit.fontawesome.com/9f798642c9.js" crossorigin="anonymous"></script>
 </head>
+
 <body>
     <header class="header container">
         <nav>
-            <span class="rentLogo">Bon Voyage</span>
+            <a href="/" class="rentLogo">
+                <img src="assets/bonVoyageIcon.png" alt="ícone Bon Voyage">
+            </a>
             <div>
-                <!-- <select name="lang" id="">
-                    <option value="en">en</option>
-                    <option value="pt">pt</option>
-                </select> -->
                 <button class="showNavButtons"><i class="fa-solid fa-bars"></i></button>
                 <ul class="navButtons">
-                    <li><a href="#whyChoose">Nós</a></li>
-                    <li><a href="#ourCars">Nossos carros</a></li>
-                    <li><a href="#faq">Perguntas Frequentes</a></li>
-                    <li><a href="#book">Reservar</a></li>
+                    <li><a href="#whyChoose">Diferenciais</a></li>
+                    <li><a href="#ourPacks">Destinos</a></li>
+                    <li><a href="#faq">Dúvidas</a></li>
+                    <li><a href="#book">Contato</a></li>
                 </ul>
             </div>
         </nav>
@@ -35,11 +36,12 @@
     <main class="main">
 
         <section class="hero">
-            <h1><span>V</span>iaje conosco, com concorto e dinheiro no bolso!
+            <h1><span>D</span>escubra o mundo. Viva experiências incríveis com segurança.
             </h1>
-                <a class="seeMore"><span>See more</span></a>
+            </h1>
+            <a class="seeMore"><span>Planeje sua Viagem</span></a>
         </section>
-    
+
 
 
 
@@ -49,34 +51,37 @@
                 <h2>Nós oferecemos qualidade, <span>com o melhor serviço e segurança</span></h2>
                 <ul>
                     <li>
-                        <i class="fa-solid fa-gauge-simple-high"></i>
+                        <i class="fa-solid fa-handshake-angle"></i>
                         <div class="chooseText">
-                            <h3>Reserva Online em Minutos</h3>
-                            <p>Esqueça a papelada. Nosso sistema é intuitivo e permite que você garanta seu veículo <b>em menos de 3 minutos</b>, de onde
-                            estiver.</p>
+                            <h3>Consultoria Especializada</h3>
+                            <p>Conte com especialistas que montam seu roteiro do zero, adaptando cada detalhe ao seu
+                                <b>estilo e orçamento</b>.
+                            </p>
                         </div>
                     </li>
                     <li>
-                        <i class="fa-solid fa-xmark"></i>
+                        <i class="fa-solid fa-shield-halved"></i>
                         <div class="chooseText">
-                            <h3>Cancelamento Gratuito</h3>
-                            <p>Seus planos mudaram? Sem problemas. Oferecemos <b>flexibilidade total</b> para que você possa reagendar ou cancelar sem custos
-                            adicionais.</p>
+                            <h3>Seguro Viagem Inclusivo</h3>
+                            <p>Sua segurança em primeiro lugar. Oferecemos <b>cobertura completa</b> contra imprevistos,
+                                cancelamentos e emergências médicas.</p>
                         </div>
                     </li>
                     <li>
-                        <i class="fa-solid fa-car-side"></i>
+                        <i class="fa-solid fa-wallet"></i>
                         <div class="chooseText">
-                            <h3>Frota Nova e Revisada</h3>
-                            <p>Viaje com total <b>segurança e tranquilidade.</b> Todos os nossos carros passam por revisões rigorosas e têm menos de 1 ano de
-                            uso.</p>
+                            <h3>Melhores Tarifas Garantidas</h3>
+                            <p>Acesso a <b>preços exclusivos</b> de companhias aéreas e hotéis que você não encontra
+                                online.
+                                Viaje mais e gaste menos.</p>
                         </div>
                     </li>
                     <li>
-                        <i class="fa-solid fa-phone"></i>
+                        <i class="fa-solid fa-phone-volume"></i>
                         <div class="chooseText">
-                            <h3>Assistência 24 Horas</h3>
-                            <p>Conte com nossa equipe a qualquer momento. Suporte rápido e eficiente, pronto para te ajudar na estrada, dia ou noite.</p>
+                            <h3>Suporte 24 Horas</h3>
+                            <p>Conte com nossa equipe a qualquer momento. Suporte rápido e eficiente via WhatsApp para
+                                te ajudar <b>durante toda a viagem.</b></p>
                         </div>
                     </li>
                 </ul>
@@ -84,40 +89,40 @@
 
 
         </section>
-    
 
 
 
 
-        <section  id="ourCars" class="ourCars ">
-            <h2>Alguns de nossos carros:</h2>
+
+        <section id="ourPacks" class="ourPacks ">
+            <h2>Pacotes em Destaque:</h2>
             <div class="carouselWrapper">
-                <button class="carouselBtn"id="leftButton"><i class="fa-solid fa-arrow-left" ></i></button>
+                <button class="carouselBtn" id="leftButton"><i class="fa-solid fa-arrow-left"></i></button>
                 <div class="carousel">
-                    
-                    <div class="car">
-                        <img src="assets/10815885.png" alt="Imagem de carro">
-                        <p>Moderno</p>
+
+                    <div class="pack">
+                        <img src="images/romanticoParis.jpg" alt="Imagem de Paris">
+                        <p>Paris: Lua de Mel</p>
                     </div>
-                    <div class="car">
-                        <img src="assets/67413.jpg" alt="Imagem de carro">
-                        <p>Sedan Branco</p>
+                    <div class="pack">
+                        <img src="images/aventuraTailandia.jpg" alt="Imagem da Tailândia">
+                        <p>Tailândia: Aventura</p>
                     </div>
-                    <div class="car">
-                        <img src="assets/vista-carro-3d.jpg" alt="Imagem de carro">
-                        <p>Vista</p>
+                    <div class="pack">
+                        <img src="images/vulcaoChile.jpg" alt="Imagem da Patagônia">
+                        <p>Chile: Patagônia</p>
                     </div>
-                    <div class="car">
-                        <img src="assets/10815885.png" alt="Imagem de carro">
-                        <p>Moderno</p>
+                    <div class="pack">
+                        <img src="images/comprasNY.jpg" alt="Imagem de Nova Iorque">
+                        <p>Nova Iorque: Compras</p>
                     </div>
-                    <div class="car">
-                        <img src="assets/67413.jpg" alt="Imagem de carro">
-                        <p>Sedan Branco</p>
+                    <div class="pack">
+                        <img src="images/praiaRN.jpg" alt="Imagem de Praia">
+                        <p>Praias do Nordeste</p>
                     </div>
-                    <div class="car">
-                        <img src="assets/vista-carro-3d.jpg" alt="Imagem de carro">
-                        <p>Vista</p>
+                    <div class="pack">
+                        <img src="images/temploJapao.jpg" alt="Imagem do Japão">
+                        <p>Japão: Cultura</p>
                     </div>
                 </div>
                 <button class="carouselBtn" id="rightButton"><i class="fa-solid fa-arrow-right"></i></button>
@@ -126,41 +131,169 @@
             </div>
         </section>
 
-        <section id="testimonials" class=" container">
-            <h2>Depoimentos</h2>
-            <div>
-                <h3>pessoa1</h3>
-                <p>Depoiimento</p>
+        <section id="testimonials" class="testimonals container">
+            <h2>Depoimentos de Viajantes</h2>
+            <div class="testimonalContainer">
+                <div class="imageContainer">
+                    <img src="assets/happyPfp.jpg" alt="">
+                </div>
+                <div class="testimonial">
+                    <p>
+                        <i class="fa-solid fa-quote-left"></i>
+                        O processo de reserva foi <b>incrivelmente rápido</b>. O roteiro estava impecável, e a
+                        consultoria
+                        deles me economizou muito tempo. Serviço <b>primeira classe</b> e eficiente!
+                        <i class="fa-solid fa-quote-right"></i>
+                    </p>
+                    <h3><span>Daniel</span>, Agilidade Aprovada</h3>
+                </div>
             </div>
-            <div>
-                <h3>pessoa1</h3>
-                <p>Depoiimento</p>
+
+
+
+            <div class="testimonalContainer">
+                <div class="imageContainer">
+                    <img src="assets/excitedPfp.jpg" alt="">
+                </div>
+                <div class="testimonial">
+                    <p>
+                        <i class="fa-solid fa-quote-left"></i>
+                        Total confiança na Bon Voyage. Nossa viagem foi exatamente como o prometido, e o <b>suporte
+                            24h</b>
+                        deu total tranquilidade. Escolha certa para férias sem preocupações.
+                        <i class="fa-solid fa-quote-right"></i>
+                    </p>
+                    <h3><span>Emilia</span>, Sentimento de Segurança</h3>
+                </div>
             </div>
-            <div>
-                <h3>pessoa1</h3>
-                <p>Depoiimento</p>
+
+
+
+            <div class="testimonalContainer">
+                <div class="imageContainer">
+                    <img src="assets/seriousPfp.jpg" alt="">
+                </div>
+                <div class="testimonial">
+                    <p>
+                        <i class="fa-solid fa-quote-left"></i>
+                        A qualidade dos serviços e parceiros é excelente. Não foi só uma compra, foi a <b>liberdade</b>
+                        de
+                        ter a melhor experiência de viagem. Super recomendo!
+                        <i class="fa-solid fa-quote-right"></i>
+                    </p>
+                    <h3><span>Carlos</span>, Melhor Experiência</h3>
+                </div>
+            </div>
+
+
+        </section>
+
+        <section id="faq" class="faq container">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="questionContainer">
+                <button class="question"><p>Como faço para reservar um pacote de viagem?</p> <i
+                        class="fa-solid fa-xmark"></i></button>
+                <p class="answer">O processo é simples! Você pode navegar em nossos pacotes no site e clicar em
+                    <b>"Solicitar Cotação"</b> ou <b>"Fale Conosco"</b>. Em
+                    seguida, um de nossos consultores entrará em contato para entender suas necessidades, personalizar a
+                    viagem e finalizar
+                    a reserva.
+                </p>
+            </div>
+
+            <div class="questionContainer">
+                <button class="question">Quais formas de pagamento são aceitas?<i
+                        class="fa-solid fa-xmark"></i></button>
+                <p class="answer notVisible">Aceitamos <b>cartão de crédito</b> (em até 12x, dependendo do pacote),
+                    <b>boleto bancário</b> e <b>transferência/PIX</b>. As condições de
+                    parcelamento variam conforme o destino e a antecedência da reserva. Consulte-nos para saber a melhor
+                    opção para a sua
+                    viagem.
+                </p>
+            </div>
+
+            <div class="questionContainer">
+                <button class="question">Posso alterar ou cancelar minha reserva?<i
+                        class="fa-solid fa-xmark"></i></button>
+                <p class="answer notVisible">Sim, é possível. No entanto, as condições de alteração e cancelamento
+                    dependem das políticas de cada fornecedor
+                    (companhias aéreas, hotéis e operadoras). Recomendamos que você leia atentamente o contrato no
+                    momento
+                    da compra e, em
+                    caso de necessidade, entre em contato com nosso suporte o mais rápido possível.</p>
+            </div>
+
+            <div class="questionContainer">
+                <button class="question">Preciso de visto ou passaporte para o meu destino?<i
+                        class="fa-solid fa-xmark"></i></button>
+                <p class="answer notVisible">A documentação necessária (passaporte, visto, vacinas) varia muito conforme
+                    o destino e sua nacionalidade. Nossa equipe
+                    de consultores <b>sempre informará</b> sobre os requisitos obrigatórios ao montar seu pacote.
+                    Lembre-se:
+                    é de responsabilidade
+                    do viajante garantir que todos os documentos estejam válidos.</p>
+            </div>
+
+            <div class="questionContainer">
+                <button class="question">Vocês oferecem seguro viagem? É obrigatório?<i
+                        class="fa-solid fa-xmark"></i></button>
+                <p class="answer notVisible">Oferecemos diversas opções de <b>seguro viagem</b> das melhores seguradoras
+                    e
+                    altamente recomendamos a contratação para
+                    qualquer destino. Para muitos países (especialmente na Europa, que exige o Tratado de Schengen), o
+                    seguro com cobertura médica é <b>obrigatório</b> para a entrada.</p>
+            </div>
+
+            <div class="questionContainer">
+                <button class="question">O que acontece se eu tiver um imprevisto durante a viagem?<i
+                        class="fa-solid fa-xmark"></i></button>
+                <p class="answer notVisible">Você nunca estará sozinho. Todos os nossos clientes têm acesso a um <b>
+                        número
+                        de emergência
+                    </b> ou <b>
+                        suporte via WhatsApp 24
+                        horas
+                    </b> para resolver qualquer imprevisto, seja um voo cancelado, um problema no check-in do hotel ou
+                    uma emergência
+                    médica.</p>
+            </div>
+
+            <div class="questionContainer">
+                <button class="question">Por que devo reservar com uma agência e não diretamente?<i
+                        class="fa-solid fa-xmark"></i></button>
+                <p class="answer notVisible">Nós oferecemos <b>curadoria, preço e segurança</b>. Nossos consultores têm
+                    acesso a tarifas exclusivas e cuidam de toda a
+                    logística e burocracia. Se houver qualquer problema, nós resolvemos para você, garantindo que suas
+                    únicas preocupações
+                    sejam aproveitar a viagem.</p>
+            </div>
+            <div class="questionContainer">
+                <button class="question">Vocês montam pacotes personalizados?<i class="fa-solid fa-xmark"></i></button>
+                <p class="answer notVisible">Sim! Nossa especialidade é criar roteiros <b>100% personalizados</b> de acordo
+                    com seus interesses, datas e orçamento. Você nos diz o que deseja e nós transformamos em realidade.
+                </p>
             </div>
         </section>
 
-        <section id="faq" class=" container">
-            <h2>FAQ</h2>
-            <p>pergunta1</p>
-            <p>pergunta2</p>
-            <p>pergunta3</p>
-            <p>pergunta4</p>
-        </section>
-
-        <section id="book" class=" container">
+        <section id="book" class="begin container">
             <h2>
-                Reserve ja o seu carro!
+                Pronto para Começar Sua Aventura?
+                <span>Receba um Orçamento e um Roteiro Exclusivo.</span>
             </h2>
-            <button>Clique aqui para fazer a reserva.</button>
+            
+            <p class=" ">
+                Fale com um de nossos consultores especializados hoje. Sem compromisso e com as melhores tarifas garantidas.
+            </p>
+            
+            <button class=" btn">
+                FALAR COM UM CONSULTOR VIA WHATSAPP <i class="fa-brands fa-whatsapp"></i>
+            </button>
         </section>
     </main>
 
 
 
-    <footer class="footer">
+    <footer class="footer container">
         <ul>
             <li><i class="fa-brands fa-linkedin"></i></li>
             <li><i class="fa-brands fa-github"></i></li>
@@ -169,4 +302,5 @@
     </footer>
     <script src="./scripts/script.js"></script>
 </body>
+
 </html>
