@@ -17,8 +17,7 @@
 <h2 id="layout">🎨 Layout</h2>
 
 <p align="center">
-        <img src="./github/bonvoyage-hero.jpg" alt="Bon Voyage Hero Section Example" width="40%">
-    <img src="./github/bonvoyage-packs.jpg" alt="Bon Voyage Tour Packages Section Example" width="40%">
+        <img src="./.github/Full BonVoyage.png" alt="Bon Voyage " width="40%">
 </p>
 
 
