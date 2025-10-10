@@ -32,6 +32,10 @@ h1 {
     font-size: 1.5em;
 }
 
+h2 {
+    font-weight: 500;
+}
+
 ul {
     list-style: none;
 }
@@ -207,6 +211,7 @@ main {
 
 .chooseText p {
     color: rgba(0, 0, 0, 0.6);
+    font-weight: 500;
 }
 
 
@@ -241,8 +246,29 @@ main {
 .carousel>* {
     flex: 1 0 100%;
     scroll-snap-align: center;
-    padding: 1em;
-    max-height: 80vh;
+    padding: .5em;
+}
+
+.pack {
+    display: flex;
+    flex-direction: column;
+    min-height: 80vh;
+}
+
+.pack img {
+    box-shadow: 3px 3px 3px #00000080;
+    flex: 1;
+    border-radius: 1em;
+    max-height: 70vh;
+    object-fit: cover;
+    object-position: middle;
+}
+
+.pack p {
+    text-align: center;
+    font-size: 1.5em;
+    padding: .5em 0;
+    font-weight: 300;
 }
 
 .carouselBtn {
@@ -273,24 +299,6 @@ main {
     transform: translateX(-.125em);
 }
 
-.pack {
-    display: flex;
-    flex-direction: column;
-}
-
-.pack img {
-    flex: 1;
-    border-radius: 1em;
-    max-height: 70vh;
-    object-position: bottom;
-}
-
-.pack p {
-    text-align: center;
-    font-size: 1.5em;
-    padding: .5em 0;
-    font-weight: 300;
-}
 
 .carouselDotsContainer {
     display: flex;
@@ -317,6 +325,9 @@ main {
 
 .testimonals {
     background-color: var(--background-grey);
+}
+
+.testimonialsContainer {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -386,8 +397,10 @@ main {
     flex-direction: column;
     gap: 1em;
     padding-bottom: 3em;
+    width: 100%;
 }
-.faq h2{
+
+.faq h2 {
     padding: 1em;
 }
 
@@ -431,44 +444,54 @@ main {
 
 .begin {
     background-color: var(--background-grey);
+}
+
+.beginContainer {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 1em;
+    padding: 3em;
+
 }
 
-.begin p {
+.beginContainer p {
     max-width: 90%;
     text-align: center;
 }
 
 .btn {
-    font-size: 1.25em;
+    font-size: 1em;
     border: none;
     background-color: var(--highlight);
     color: var(--background);
     border-radius: .5em;
-    padding: 1em .5em;
+    padding: .75em .5em;
 }
 
 /* footer */
 .footer {
     background-color: var(--background-grey);
+}
+
+.footerContainer {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 1em;
+    padding: 1em 1.5%;
+
 }
 
-.footer ul {
+.footerContainer ul {
     display: flex;
     font-size: 2em;
     gap: .5em;
 }
 
-.footer {
+.footerContainer {
     text-align: center;
 }
 
@@ -476,52 +499,146 @@ main {
 
 /* Tablets */
 @media (min-width: 768px) {
+    .hero {
+        background-image: url('../images/herobanner-medium.jpg');
+        background-position: bottom;
+    }
+
     .navButtons {
         flex-direction: row;
         gap: .2em;
+        font-size: .75em;
     }
 
-    .whyChoose ul {
-        flex-direction: row;
-        flex-wrap: wrap;
-    }
 
-    .whyChoose ul li {
-        flex: 1 0 45%;
-    }
-
-    .whyChoose ul li:nth-child(1) {
-        border-top-right-radius: 0;
-    }
-
-    .whyChoose ul li:nth-child(2) {
-        border-top-right-radius: 1em;
-    }
-
-    .whyChoose ul li:nth-child(3) {
-        border-bottom-left-radius: 1em;
-    }
-
-    .whyChoose ul li:nth-child(4) {
-        border-bottom-left-radius: 0;
-    }
-    .pack{
+    .pack {
         padding: 0 5%;
+        min-height: 60vh;
     }
+
     .imageContainer {
         min-width: 7em;
         min-height: 7em;
     }
-    .imageContainer img{
+
+    .imageContainer img {
         min-width: 80%;
         min-height: 90%;
+
+    }
+
+    .testimonial {
+        font-size: 1.3em;
+    }
+
+    .question {
+        font-size: 1.5em;
+    }
+
+    .answer {
+        font-size: 1.4em;
+    }
+        .beginContainer {
+            gap: 1.5em;
+        }
+    }
+    
+    
+    /* Small laptops / desktops */
+    @media (min-width: 1024px) {
+        .hero {
+            font-size: 1.5em;
+            
+            h1 {
+                max-width: fit-content;
+            }
+        }
         
+        h2 {
+            font-size: 2em;
+        }
+        
+        
+        .whyChoose {
+            
+            ul {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+            
+            i {
+                font-size: 1.75em;
+        }
+
+        h3 {
+            font-size: 1.3em;
+        }
+        
+        p {
+            font-size: 1.1em;
+        }
+        
+        ul li {
+            flex: 1 0 45%;
+        }
+        
+        li:nth-child(1) {
+            border-top-right-radius: 0;
+        }
+        
+        li:nth-child(2) {
+            border-top-right-radius: 1em;
+        }
+        
+        li:nth-child(3) {
+            border-bottom-left-radius: 1em;
+        }
+        
+        li:nth-child(4) {
+            border-bottom-left-radius: 0;
+        }
+    }
+    
+    .beginContainer p {
+        font-size: 1.4em;
+    }
+    
+    .btn {
+        font-size: 1.3em;
     }
 }
 
-
-/* Small laptops / desktops */
+/* Large desktops */
 @media (min-width: 1024px) {}
 
 /* Large desktops */
-@media (min-width: 1280px) {}
+@media (min-width: 1280px) {
+    
+    .container,
+    .carousel {
+        max-width: 1440px;
+        margin: auto;
+    }
+
+    .hero {
+        justify-content: center;
+        align-items: center;
+        background-image: url(../images/herobanner-big.jpg);
+
+        h1 {
+            padding: 0;
+            margin: 0;
+            max-width: 80%;
+            text-align: center;
+        }
+    }
+
+    .carouselWrapper {
+        max-width: 1600px;
+        margin: auto;
+    }
+
+    .carouselBtn {
+        font-size: 2.5em;
+    }
+}

@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bon voyage</title>
-    <link rel="stylesheet" href="/styles/style.css">
+    <title>Bon Voyage</title>
+    <link rel="stylesheet" href="./styles/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="shortcut icon" href='./assets/bonVoyageIcon.png' type="image/x-icon">
@@ -99,31 +99,34 @@
             <div class="carouselWrapper">
                 <button class="carouselBtn" id="leftButton"><i class="fa-solid fa-arrow-left"></i></button>
                 <div class="carousel">
-
-                    <div class="pack">
-                        <img src="images/romanticoParis.jpg" alt="Imagem de Paris">
-                        <p>Paris: Lua de Mel</p>
-                    </div>
-                    <div class="pack">
-                        <img src="images/aventuraTailandia.jpg" alt="Imagem da Tailândia">
-                        <p>Tailândia: Aventura</p>
-                    </div>
                     <div class="pack">
                         <img src="images/vulcaoChile.jpg" alt="Imagem da Patagônia">
                         <p>Chile: Patagônia</p>
                     </div>
                     <div class="pack">
+                        <img src="images/temploJapao.jpg" alt="Imagem do Japão">
+                        <p>Japão: Cultura</p>
+                    </div>
+
+                    <div class="pack">
+                        <img src="images/aventuraTailandia.jpg" alt="Imagem da Tailândia">
+                        <p>Tailândia: Aventura</p>
+                    </div>
+
+                    <div class="pack">
                         <img src="images/comprasNY.jpg" alt="Imagem de Nova Iorque">
                         <p>Nova Iorque: Compras</p>
+                    </div>
+                    <div class="pack">
+                        <img src="images/romanticoParis.jpg" alt="Imagem de Paris">
+                        <p>Paris: Lua de Mel</p>
                     </div>
                     <div class="pack">
                         <img src="images/praiaRN.jpg" alt="Imagem de Praia">
                         <p>Praias do Nordeste</p>
                     </div>
-                    <div class="pack">
-                        <img src="images/temploJapao.jpg" alt="Imagem do Japão">
-                        <p>Japão: Cultura</p>
-                    </div>
+
+
                 </div>
                 <button class="carouselBtn" id="rightButton"><i class="fa-solid fa-arrow-right"></i></button>
             </div>
@@ -131,7 +134,9 @@
             </div>
         </section>
 
-        <section id="testimonials" class="testimonals container">
+        <section id="testimonials" class="testimonals">
+            <div class="testimonialsContainer container">
+                
             <h2>Depoimentos de Viajantes</h2>
             <div class="testimonalContainer">
                 <div class="imageContainer">
@@ -184,6 +189,7 @@
                     <h3><span>Carlos</span>, Melhor Experiência</h3>
                 </div>
             </div>
+            </div>
 
 
         </section>
@@ -191,8 +197,9 @@
         <section id="faq" class="faq container">
             <h2>Perguntas Frequentes (FAQ)</h2>
             <div class="questionContainer">
-                <button class="question"><p>Como faço para reservar um pacote de viagem?</p> <i
-                        class="fa-solid fa-xmark"></i></button>
+                <button class="question">
+                    <p>Como faço para reservar um pacote de viagem?</p> <i class="fa-solid fa-xmark"></i>
+                </button>
                 <p class="answer">O processo é simples! Você pode navegar em nossos pacotes no site e clicar em
                     <b>"Solicitar Cotação"</b> ou <b>"Fale Conosco"</b>. Em
                     seguida, um de nossos consultores entrará em contato para entender suas necessidades, personalizar a
@@ -269,36 +276,40 @@
             </div>
             <div class="questionContainer">
                 <button class="question">Vocês montam pacotes personalizados?<i class="fa-solid fa-xmark"></i></button>
-                <p class="answer notVisible">Sim! Nossa especialidade é criar roteiros <b>100% personalizados</b> de acordo
+                <p class="answer notVisible">Sim! Nossa especialidade é criar roteiros <b>100% personalizados</b> de
+                    acordo
                     com seus interesses, datas e orçamento. Você nos diz o que deseja e nós transformamos em realidade.
                 </p>
             </div>
         </section>
 
-        <section id="book" class="begin container">
-            <h2>
-                Pronto para Começar Sua Aventura?
-                <span>Receba um Orçamento e um Roteiro Exclusivo.</span>
-            </h2>
-            
-            <p class=" ">
-                Fale com um de nossos consultores especializados hoje. Sem compromisso e com as melhores tarifas garantidas.
-            </p>
-            
-            <button class=" btn">
-                FALAR COM UM CONSULTOR VIA WHATSAPP <i class="fa-brands fa-whatsapp"></i>
-            </button>
+        <section id="book" class="begin">
+            <div class="beginContainer container">
+                <h2>
+                    Pronto para Começar Sua Aventura?
+                    <span>Receba um Orçamento e um Roteiro Exclusivo.</span>
+                </h2>
+                <p class=" ">
+                    Fale com um de nossos consultores especializados hoje. Sem compromisso e com as melhores tarifas
+                    garantidas.
+                </p>
+                <button class=" btn">
+                    FALAR COM UM CONSULTOR VIA WHATSAPP <i class="fa-brands fa-whatsapp"></i>
+                </button>
+            </div>
         </section>
     </main>
 
 
 
-    <footer class="footer container">
-        <ul>
-            <li><i class="fa-brands fa-linkedin"></i></li>
-            <li><i class="fa-brands fa-github"></i></li>
-        </ul>
-        <p>© Copyright <span>Michael Costa Ribeiro.</span> Todos os direitos reservados.</p>
+    <footer class="footer">
+        <div class="footerContainer container">
+            <ul>
+                <li><i class="fa-brands fa-linkedin"></i></li>
+                <li><i class="fa-brands fa-github"></i></li>
+            </ul>
+            <p>© Copyright <span>Michael Costa Ribeiro.</span> Todos os direitos reservados.</p>
+        </div>
     </footer>
     <script src="./scripts/script.js"></script>
 </body>
