@@ -38,6 +38,7 @@ function scrollCarousel(direction) {
         carousel.scrollBy(-scrollDistance, 0)
     else
         carousel.scrollBy(scrollDistance, 0)
+    
 
 
 }
@@ -78,15 +79,30 @@ carousel.addEventListener('scroll', () => {
 function getActiveItemIndex() {
     const currentScroll = carousel.scrollLeft;
     const itemWidth = packs[0].clientWidth
-    return Math.round(currentScroll / itemWidth);
+    const roundedScroll = Math.round(currentScroll / itemWidth)
+    if (roundedScroll >= packs.length) return packs.length - 1
+    return roundedScroll;
 }
 
+function updateArrowVisibility() {
+    const carousel = document.getElementsByClassName('carousel')[0]
+    if (carousel.scrollLeft < 50){
+        leftButton.style.display = 'none'
+    } else if (carousel.scrollLeft > carousel.scrollWidth - carousel.clientWidth - 50){
+        rightButton.style.display = 'none'
+    } else {
+        leftButton.style.display = 'block'
+        rightButton.style.display = 'block'
+    }
 
+}
 
 function updateDotColor(dot) {
     const dotList = document.querySelectorAll('.dot')
     dotList.forEach((currentDot) => currentDot.classList.remove('active'))
     dot.classList.add('active')
+    updateArrowVisibility()
+    
 }
 
 
@@ -101,8 +117,10 @@ questions.forEach((question) => {
         let questionDisplay = questionText.style.display
 
         if (questionDisplay === 'none') {
+            question.classList.add('questionActive')
             questionText.style.display = 'block'
         } else if (questionDisplay === 'block') {
+            question.classList.remove('questionActive')
             questionText.style.display = 'none'
 
         }

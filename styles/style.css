@@ -4,6 +4,7 @@
     --highlight: #FF5722;
     --background: #FFFFFF;
     --background-grey: rgba(0, 0, 0, 0.05);
+    --title-color: rgba(0, 0, 0, 0.9);
 
     --font-color-grey: rgba(0, 0, 0, 0.15);
     --titleFont: 'Poppins', sans-serif;
@@ -26,6 +27,7 @@ h2,
 h3 {
     font-family: var(--titleFont);
     text-align: center;
+    color: var(--title-color);
 }
 
 h1 {
@@ -44,6 +46,9 @@ main {
     display: flex;
     flex-direction: column;
     gap: 2.5em;
+}
+a{
+    color: inherit;
 }
 
 .container {
@@ -91,7 +96,7 @@ main {
     flex-direction: column;
     align-items: end;
     gap: 1.5em;
-    font-size: .6em;
+    font-size: .75em;
     padding: .5em 0;
 }
 
@@ -149,6 +154,7 @@ main {
 }
 
 .seeMore {
+    text-decoration: none;
     color: var(--background);
     background-color: var(--highlight);
     padding: .75em 1em;
@@ -238,13 +244,13 @@ main {
 .carousel {
     overflow-x: scroll;
     display: flex;
-
+    padding: 1em;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
 }
 
 .carousel>* {
-    flex: 1 0 100%;
+    flex: 1 0 90%;
     scroll-snap-align: center;
     padding: .5em;
 }
@@ -252,22 +258,40 @@ main {
 .pack {
     display: flex;
     flex-direction: column;
-    min-height: 80vh;
+    max-height: 60vh;
+    background-color: var(--font-color-grey);
+    margin: 1em 5%;
+    border-radius: 1em;
+    box-shadow: 3px 3px 3px #00000080;
 }
 
 .pack img {
-    box-shadow: 3px 3px 3px #00000080;
     flex: 1;
     border-radius: 1em;
-    max-height: 70vh;
+    min-height: 55%;
+    max-height: 55%;
     object-fit: cover;
     object-position: middle;
 }
 
+.packText {
+    min-height: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--title-color);
+    flex: 1;
+}
+
+.pack h3 {
+    text-align: center;
+    font-size: 1.75em;
+    font-weight: 500;
+}
+
 .pack p {
     text-align: center;
-    font-size: 1.5em;
-    padding: .5em 0;
+    font-size: 1.25em;
     font-weight: 300;
 }
 
@@ -282,7 +306,7 @@ main {
     box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.3);
     border-radius: 50%;
     cursor: pointer;
-    transition: .25s;
+    transition: 3s;
 }
 
 .carouselBtn:hover {
@@ -292,6 +316,7 @@ main {
 
 #leftButton {
     transform: translateX(.125em);
+    display: none;
 }
 
 #rightButton {
@@ -418,6 +443,7 @@ main {
 }
 
 .question {
+    cursor: pointer;
     padding: 1em;
     font-size: 1.25em;
     border: none;
@@ -429,9 +455,13 @@ main {
 
     i {
         text-align: right;
-        width: 20%;
         font-size: 1.5em;
+        transition: .25s;
     }
+}
+
+.questionContainer:has(.questionActive) i {
+    transform: rotate(45deg);
 }
 
 .answer {
@@ -468,6 +498,8 @@ main {
     color: var(--background);
     border-radius: .5em;
     padding: .75em .5em;
+    cursor: pointer;
+    text-decoration: none;
 }
 
 /* footer */
@@ -511,10 +543,46 @@ main {
     }
 
 
-    .pack {
-        padding: 0 5%;
-        min-height: 60vh;
+    .carousel {
+        gap: 1em;
     }
+
+    .carousel>* {
+        scroll-snap-align: end;
+    }
+
+    .pack {
+        flex: 1 0 45%;
+        padding: 1em .5em;
+        min-height: 60vh;
+        margin: 0;
+    }
+
+    .pack img {
+        min-height: 60%;
+        width: 100%;
+        max-height: 60%;
+
+        object-fit: cover;
+    }
+
+    .packText {
+        min-height: 30%;
+    }
+
+    .pack h3 {
+        font-size: 1.4em;
+    }
+
+    .pack p {
+        font-size: 1.2em;
+    }
+
+    .dot {
+        display: none;
+    }
+
+
 
     .imageContainer {
         min-width: 7em;
@@ -538,82 +606,91 @@ main {
     .answer {
         font-size: 1.4em;
     }
-        .beginContainer {
-            gap: 1.5em;
+
+    .beginContainer {
+        gap: 1.5em;
+    }
+}
+
+
+/* Small laptops / desktops */
+@media (min-width: 1024px) {
+    .hero {
+        font-size: 1.5em;
+
+        h1 {
+            max-width: fit-content;
         }
     }
-    
-    
-    /* Small laptops / desktops */
-    @media (min-width: 1024px) {
-        .hero {
-            font-size: 1.5em;
-            
-            h1 {
-                max-width: fit-content;
-            }
+
+    h2 {
+        font-size: 2em;
+    }
+
+    .pack {
+        flex: 1 0 32.5%;
+    }
+
+
+    .whyChoose {
+
+        ul {
+            flex-direction: row;
+            flex-wrap: wrap;
         }
-        
-        h2 {
-            font-size: 2em;
-        }
-        
-        
-        .whyChoose {
-            
-            ul {
-                flex-direction: row;
-                flex-wrap: wrap;
-            }
-            
-            i {
-                font-size: 1.75em;
+
+        i {
+            font-size: 1.75em;
         }
 
         h3 {
             font-size: 1.3em;
         }
-        
+
         p {
             font-size: 1.1em;
         }
-        
+
         ul li {
             flex: 1 0 45%;
         }
-        
+
         li:nth-child(1) {
             border-top-right-radius: 0;
         }
-        
+
         li:nth-child(2) {
             border-top-right-radius: 1em;
         }
-        
+
         li:nth-child(3) {
             border-bottom-left-radius: 1em;
         }
-        
+
         li:nth-child(4) {
             border-bottom-left-radius: 0;
         }
     }
-    
+
     .beginContainer p {
         font-size: 1.4em;
     }
-    
+
     .btn {
         font-size: 1.3em;
     }
 }
 
 /* Large desktops */
-@media (min-width: 1024px) {}
+@media (min-width: 1024px) {
+    .pack {
+        flex: 1 0 24.25%;
+    }
+}
 
 /* Large desktops */
 @media (min-width: 1280px) {
-    
+
     .container,
     .carousel {
         max-width: 1440px;
@@ -640,5 +717,13 @@ main {
 
     .carouselBtn {
         font-size: 2.5em;
+    }
+
+    .pack h3 {
+        font-size: 1.8em;
+    }
+
+    .pack p {
+        font-size: 1.4em;
     }
 }
